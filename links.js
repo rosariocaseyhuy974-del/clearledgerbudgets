@@ -11,6 +11,9 @@ window.CLEARLEDGER_LINKS = {
   product08: "https://app.lava.top/products/2acc92c9-3285-4a6d-81f9-ed6ef94d620d", // 2027 Airbnb & Rental Property Schedule E ($16)
   product09: "https://app.lava.top/products/e8928705-5295-4875-a4e9-075f38f8fe34", // 2027 Couples Fair-Share Budget ($12)
   product10: "https://app.lava.top/products/88cbce8f-ea46-43fa-8229-934fc9d664af", // 2027 Net Worth & FIRE Milestone Dashboard ($13)
+  product11: "https://app.lava.top/products/051a5217-cce6-4a25-973f-69c71297925e", // 2027 Home Renovation & Remodel Budget ($15)
+  product12: "https://app.lava.top/products/518d0059-c9c4-46f8-8058-c7526653327a", // 2027 Home Inventory & Insurance Coverage Gap ($15)
+  product13: "https://app.lava.top/products/0037905a-ffda-40ed-8c64-8267ede2a288", // 2027 30-Day Declutter & Home Reset Kit ($9)
 };
 
 document.addEventListener("DOMContentLoaded", function () {
