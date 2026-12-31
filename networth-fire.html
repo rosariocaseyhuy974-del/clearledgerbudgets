@@ -61,6 +61,57 @@
   </div>
 </section>
 
+<!-- UPGRADE_START -->
+
+<section class="preview-sec">
+  <div class="container">
+    <span class="badge">Real Inside-the-Download Preview</span>
+    <h2 class="sec-title" style="font-size:26px;">See Exactly What You Get Inside</h2>
+    <p class="sec-sub" style="margin-bottom:8px;">Actual tabs and pages from this exact download — click any preview to inspect full size.</p>
+    <div class="preview-grid"><div class="preview-card"><img src="img/previews/cl_p10_t1.png" alt="Net Worth &amp; FIRE Dashboard: Assets, Debt, Coast/Lean/Regular FIRE Progress" loading="lazy"><div class="preview-cap"><span>Net Worth &amp; FIRE Dashboard: Assets, Debt, Coast/Lean/Regular FIRE Progress</span><span class="zoom-hint">Click to zoom</span></div></div><div class="preview-card"><img src="img/previews/cl_p10_t2.png" alt="Monthly Net Worth Snapshots &amp; Freedom Milestone Projections" loading="lazy"><div class="preview-cap"><span>Monthly Net Worth Snapshots &amp; Freedom Milestone Projections</span><span class="zoom-hint">Click to zoom</span></div></div></div>
+  </div>
+</section>
+
+<section class="preview-sec" style="padding-top:10px;">
+  <div class="container">
+    <h2 class="sec-title" style="font-size:25px;">Start Using It in Under 2 Minutes</h2>
+    <div class="howto-grid">
+      <div class="howto-card"><div class="howto-step">Step 1 &bull; Instant File</div><h4>Download Immediately</h4><p>Right after checkout, open your instant link (plus email receipt) to save your ZIP pack to any computer, tablet, or Drive.</p></div>
+      <div class="howto-card"><div class="howto-step">Step 2 &bull; Excel or Free Sheets</div><h4>Open in Your Preferred App</h4><p>Double-click in Microsoft Excel — or drag into free Google Drive and click <em>Open with Google Sheets</em>. Zero software fees.</p></div>
+      <div class="howto-card"><div class="howto-step">Step 3 &bull; Type Blue Cells Only</div><h4>Watch Charts Update Live</h4><p>Every formula, dropdown, and dashboard chart is pre-built and locked against errors. Just enter your numbers into the soft-blue inputs.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="preview-sec" style="padding-top:0;"><div class="container">
+  <div class="upsell-banner">
+    <div>
+      <h3>Want All 3 Core 2027 Finance Trackers Together?</h3>
+      <p>Save 33% with our Complete 2027 Money Reset Bundle (Budget Dashboard + Debt Calculator + Freelancer Tax P&amp;L) — or grab our Free 4-Page Savings PDF first.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <a class="btn btn-gold" href="complete-2027-bundle.html">View $24 Bundle</a>
+      <a class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.55);" href="free-savings-kit.html">Free PDF Kit</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="lb-modal" id="lbModal" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Enlarged Preview"></div>
+<script>
+document.querySelectorAll('.preview-card').forEach(function(c){
+  c.addEventListener('click', function(){
+    var img = c.querySelector('img');
+    if (img) {
+      document.getElementById('lbImg').src = img.src;
+      document.getElementById('lbModal').classList.add('open');
+    }
+  });
+});
+</script>
+
+
+<!-- UPGRADE_END -->
 <footer>
   <div class="container">
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center;">

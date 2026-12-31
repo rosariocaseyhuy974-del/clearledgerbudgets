@@ -56,6 +56,44 @@
   </div>
 </section>
 
+<!-- UPGRADE_START -->
+
+<section class="preview-sec">
+  <div class="container">
+    <span class="badge">Real Inside-the-Download Preview</span>
+    <h2 class="sec-title" style="font-size:26px;">See Exactly What You Get Inside</h2>
+    <p class="sec-sub" style="margin-bottom:8px;">Actual tabs and pages from this exact download — click any preview to inspect full size.</p>
+    <div class="preview-grid"><div class="preview-card"><img src="img/previews/cl_free_p1.png" alt="Page 1: 2027 52-Week Visual Savings Tracker (Print &amp; Color In)" loading="lazy"><div class="preview-cap"><span>Page 1: 2027 52-Week Visual Savings Tracker (Print &amp; Color In)</span><span class="zoom-hint">Click to zoom</span></div></div><div class="preview-card"><img src="img/previews/cl_free_p2.png" alt="Page 2: 30-Day No-Spend Challenge Calendar &amp; Reflection Box" loading="lazy"><div class="preview-cap"><span>Page 2: 30-Day No-Spend Challenge Calendar &amp; Reflection Box</span><span class="zoom-hint">Click to zoom</span></div></div></div>
+  </div>
+</section>
+
+
+
+<section class="preview-sec" style="padding-top:0;"><div class="container">
+  <div class="upsell-banner">
+    <div>
+      <h3>Love the Clean Layout? Upgrade to the Full 2027 Bundle</h3>
+      <p>Get our 2027 Budget Dashboard (16 tabs) + Debt Payoff Calculator + Freelancer P&amp;L Bookkeeping + 4-Page Printable Kit together for $24 (save 33%).</p>
+    </div>
+    <a class="btn btn-gold" href="complete-2027-bundle.html">See the $24 Bundle &rarr;</a>
+  </div>
+</div></section>
+
+<div class="lb-modal" id="lbModal" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Enlarged Preview"></div>
+<script>
+document.querySelectorAll('.preview-card').forEach(function(c){
+  c.addEventListener('click', function(){
+    var img = c.querySelector('img');
+    if (img) {
+      document.getElementById('lbImg').src = img.src;
+      document.getElementById('lbModal').classList.add('open');
+    }
+  });
+});
+</script>
+
+
+<!-- UPGRADE_END -->
 <footer>
   <div class="container">
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;align-items:center;">
